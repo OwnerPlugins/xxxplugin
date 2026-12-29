@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.6'
-changelog='- Fixed crash when two of the sites are opened'
+version='1.7'
+changelog='- Translations repaired: no more crashes in some languages\n- Plugin much smaller: damaged language files removed'
 
 TMPPATH=/tmp/xxxplugin-install
 FILEPATH=/tmp/xxxplugin-main.tar.gz
