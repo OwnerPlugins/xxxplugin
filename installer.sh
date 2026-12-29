@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.5'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='1.6'
+changelog='- Fixed crash when two of the sites are opened'
 
 TMPPATH=/tmp/xxxplugin-install
 FILEPATH=/tmp/xxxplugin-main.tar.gz
