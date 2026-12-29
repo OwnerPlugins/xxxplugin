@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.4'
-changelog='\nRecode all file and sites'
+version='1.5'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/xxxplugin-install
 FILEPATH=/tmp/xxxplugin-main.tar.gz

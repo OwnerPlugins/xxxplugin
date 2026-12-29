@@ -13,6 +13,6 @@
   <eLabel backgroundColor="#00ffffff" position="0,39" size="1280,2" zPosition="2" />
   <eLabel backgroundColor="#00ffffff" position="0,656" size="1280,2" zPosition="2" />
   <eLabel backgroundColor="#30000000" position="0,0" size="1280,720" transparent="0" zPosition="-9" foregroundColor="#00ffffff" />
-  <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/xxxplugin/res/pics/menu_plug.png" position="0,0" zPosition="-2" size="1280,720" />
+  <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/xxxplugin/res/pics/menu_plug_1280x720.jpg" position="0,0" zPosition="-2" size="1280,720" />
   <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/xxxplugin/res/pics/backg2.png" position="889,45" zPosition="2" size="214,294" alphatest="on" scale="1" />
 </screen>

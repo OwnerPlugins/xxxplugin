@@ -1,7 +1,7 @@
 <screen name="GridMain" position="0,0" size="1920,1080" title="GridMain" backgroundColor="#ff000000" flags="wfNoBorder">
     <ePixmap position="0,0" zPosition="2" size="1920,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/xxxplugin/res/pics/menu_plug.png" />
     <widget name="title" position="86,1090" size="1766,80" zPosition="5" halign="center" valign="center" foregroundColor="#7bd7f7" backgroundColor="#000000" font="Regular;60" transparent="1" />
-    <widget name="frame" position="134,145" size="240,240" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/xxxplugin/res/img/framefhd.png" zPosition="5" alphatest="blend" scale="1" />
+    <widget name="frame" position="134,145" size="240,240" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/xxxplugin/res/img/framefhd_240x240.png" zPosition="5" alphatest="blend" scale="1" />
     <widget name="pixmap1" position="174,190" size="200,200" zPosition="6" transparent="1" alphatest="blend" scale="stretch" />
     <widget source="label1" render="Label" position="122,411" size="250,90" font="Regular;34" halign="center" zPosition="6" transparent="1" foregroundColor="#ffffff" backgroundColor="#000000" valign="center" />
     <widget name="pixmap2" position="533,190" size="200,200" zPosition="6" transparent="1" alphatest="blend" scale="stretch" />
