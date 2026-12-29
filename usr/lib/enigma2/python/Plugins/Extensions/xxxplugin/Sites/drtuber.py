@@ -251,7 +251,7 @@ class drtuber(Screen):
             },
             -1
         )
-        self.onLayoutFinish.append(self.cat)
+        self.onFirstExecBegin.append(self.cat)
 
     def cat(self):
         if "categories" in self.name.lower():
